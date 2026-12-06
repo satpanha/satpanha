@@ -1,151 +1,153 @@
 {
   "meta": {
-    "title": "សាត ពញ្ញា — Mission Control",
-    "description": "ផតហ្វូលីយោរបស់ សាត ពញ្ញា និស្សិតវិស្វកម្មសូហ្វតវែរនៅ CADT ដែលកំពុងស្វែងរកកម្មសិក្សា DevOps។"
+    "title": "សាត ពញ្ញា — Software Developer និង Applied Data Science",
+    "description": "Portfolio របស់ សាត ពញ្ញា និស្សិតវិស្វកម្មសូហ្វវែរនៅ CADT ដែលមានបទពិសោធន៍លើ Full-stack Development និង Applied Data Science។"
   },
   "ui": {
-    "missionControl": "មជ្ឈមណ្ឌលបញ្ជាការ",
+    "missionControl": "Mission Control — គម្រោងសាកល្បង 3D",
     "flatView": "ទិដ្ឋភាពសាមញ្ញ",
     "threeDView": "ទិដ្ឋភាព 3D",
-    "loadingScene": "កំពុងដំណើរការប្រព័ន្ធព្រះអាទិត្យ 3D...",
+    "loadingScene": "កំពុងដំណើរការបទពិសោធន៍ 3D...",
     "language": "ភាសា",
     "skipToContent": "រំលងទៅមាតិកា",
     "sections": "ផ្នែក",
     "overview": "ទិដ្ឋភាពរួម",
-    "allBodies": "គ្រប់អង្គផ្កាយ",
-    "focusedBody": "អង្គផ្កាយកំពុងផ្តោត",
-    "systemOverview": "ទិដ្ឋភាពរួមប្រព័ន្ធព្រះអាទិត្យ — ជ្រើសរើសអង្គផ្កាយ",
+    "allBodies": "គ្រប់ផ្នែក",
+    "focusedBody": "ផ្នែកដែលបានជ្រើសរើស",
+    "systemOverview": "ជ្រើសរើសផ្នែកមួយដើម្បីមើល",
     "keyHintsLabel": "ការបញ្ជាដោយក្ដារចុច",
-    "keyHintsSelect": "1–6 ជ្រើសរើសអង្គផ្កាយ",
-    "keyHintsCycle": "←/→ ប្តូរវេន",
-    "keyHintsReset": "Esc ទិដ្ឋភាពរួម",
-    "prevBody": "អង្គផ្កាយមុន",
-    "nextBody": "អង្គផ្កាយបន្ទាប់",
+    "keyHintsSelect": "1–6 ជ្រើសរើសផ្នែក",
+    "keyHintsCycle": "←/→ ប្តូរផ្នែក",
+    "keyHintsReset": "Esc ត្រឡប់ទៅទិដ្ឋភាពរួម",
+    "prevBody": "ផ្នែកមុន",
+    "nextBody": "ផ្នែកបន្ទាប់",
     "closePanel": "ត្រឡប់ទៅទិដ្ឋភាពរួម (Esc)",
-    "telemetryTitle": "ទិន្នន័យប្រព័ន្ធ",
-    "telemetryNoData": "មិនទាន់មានទិន្នន័យប្រព័ន្ធ",
-    "telemetryCommit": "កូដ Commit",
-    "telemetryDeployedAt": "ដាក់ឱ្យប្រើប្រាស់",
+    "telemetryTitle": "ទិន្នន័យ Build",
+    "telemetryNoData": "មិនទាន់មានទិន្នន័យ Deployment",
+    "telemetryCommit": "Commit",
+    "telemetryDeployedAt": "បានដាក់ឱ្យប្រើ",
     "telemetryPipeline": "Pipeline",
     "telemetryLighthouse": "Lighthouse",
-    "inProgress": "កំពុងរៀន",
+    "inProgress": "កំពុងអភិវឌ្ឍ",
     "planned": "មានគម្រោង",
-    "role": "តួនាទីរបស់ខ្ញុំ",
-    "stack": "បច្ចេកវិទ្យា",
-    "level": "កម្រិត"
+    "role": "ការរួមចំណែករបស់ខ្ញុំ",
+    "stack": "បច្ចេកវិទ្យា"
   },
   "sections": {
     "home": {
       "id": "home",
-      "body": "Sun",
-      "label": "ទំព័រដើម",
+      "body": "ទំព័រដើម",
+      "label": "ការណែនាំ",
       "name": "សាត ពញ្ញា",
-      "headline": "អ្នកស្វែងរកការងារជាវិស្វករ DevOps",
-      "pitch": "និស្សិតវិស្វកម្មសូហ្វតវែរនៅ CADT រាជធានីភ្នំពេញ។ {{TODO: សេចក្តីណែនាំខ្លីមួយបន្ទាត់}}",
+      "headline": "Software Developer | Full-Stack Development & Applied Data Science",
+      "pitch": "និស្សិតវិស្វកម្មសូហ្វវែរនៅ CADT។ ខ្ញុំបង្កើត Full-stack Application និងគំរូប្រព័ន្ធដែលប្រើប្រាស់ទិន្នន័យ ដោយផ្តោតលើប្រព័ន្ធដែលអាចទុកចិត្តបាន និងដំណោះស្រាយជាក់ស្តែង។",
       "links": [
-        { "label": "អ៊ីមែល", "href": "{{TODO: email link}}" },
-        { "label": "GitHub", "href": "{{TODO: GitHub URL}}" },
-        { "label": "LinkedIn", "href": "{{TODO: LinkedIn URL}}" }
+        { "label": "អ៊ីមែល", "href": "mailto:satpanha618@gmail.com" },
+        { "label": "GitHub", "href": "https://github.com/satpanha" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sat-panha/" }
       ]
     },
     "missions": {
       "id": "missions",
-      "body": "Planet 1",
-      "label": "បេសកកម្ម",
-      "intro": "ករណីសិក្សា។",
+      "body": "ការងារ",
+      "label": "គម្រោងដែលបានជ្រើសរើស",
+      "intro": "គម្រោងលើ Software, Data និង Applied AI។",
       "projects": [
         {
+          "name": "AI Traffic Detection & Adaptive Control",
+          "summary": "គំរូប្រព័ន្ធត្រួតពិនិត្យចរាចរណ៍តាមកាមេរ៉ាចំនួនបួន ដែលសម្គាល់ និងរាប់យានយន្ត ហើយកែសម្រួលរយៈពេលភ្លើងបៃតងតាមបរិមាណចរាចរណ៍។",
+          "role": "រៀបចំទិន្នន័យ UA-DETRAC វាយតម្លៃ YOLOv5 និង YOLOv8 និងបង្កើតគំរូដោយប្រើ Python/OpenCV/PyTorch ជាមួយ Logic កែសម្រួលពេលវេលា។",
+          "stack": ["Python", "YOLOv5", "YOLOv8", "OpenCV", "PyTorch", "PySide6"]
+        },
+        {
+          "name": "LegalRAG — Khmer Legal Search",
+          "summary": "គម្រោងស្វែងរក និងឆ្លើយសំណួរអំពីច្បាប់ជាភាសាខ្មែរ ដើម្បីធ្វើឱ្យឯកសារច្បាប់កម្ពុជាងាយស្រួលស្វែងរក និងយល់ដឹង។",
+          "role": "ទទួលខុសត្រូវលើ BM25 baseline រួមមានការសម្អាត OCR ការធ្វើ normalization ភាសាខ្មែរ ការស្ដារ metadata ការធ្វើ index តាមមាត្រា និងការវាយតម្លៃលទ្ធផលស្វែងរក។",
+          "stack": ["Python", "BM25", "OCR", "Khmer text processing", "Information Retrieval"]
+        },
+        {
+          "name": "Multi-tenant CRM Platform",
+          "summary": "ប្រព័ន្ធគ្រប់គ្រងអតិថិជន និងការលក់ ដែលអភិវឌ្ឍដោយក្រុមពីរនាក់ក្នុងវដ្ត Agile ចំនួនប្រាំមួយ Sprint។ ព័ត៌មានលម្អិតរបស់គម្រោងក្រុមហ៊ុនត្រូវបានរក្សាជាការសម្ងាត់។",
+          "role": "ចូលរួមវិភាគតម្រូវការ រចនា PostgreSQL schema បង្កើត NestJS API ភ្ជាប់ React/TypeScript workflow ធ្វើ Integration Testing និងរៀបចំសម្រាប់ Deployment។",
+          "stack": ["NestJS", "React", "TypeScript", "PostgreSQL", "Redis", "Docker"]
+        },
+        {
           "name": "Domrov LMS",
-          "summary": "{{TODO: ពណ៌នាគម្រោង}}",
-          "role": "{{TODO: តួនាទី}}",
-          "stack": ["{{TODO: stack}}"]
-        },
-        {
-          "name": "Multi-tenant CRM",
-          "summary": "គម្រោងរបស់និយោជក។ បង្ហាញតែស្ថាបត្យកម្ម និងតួនាទីរបស់ខ្ញុំប៉ុណ្ណោះ គ្មានឈ្មោះអតិថិជន ទិន្នន័យ ឬរូបថតអេក្រង់ទេ។",
-          "role": "{{TODO: តួនាទី}}",
-          "stack": ["NestJS", "PostgreSQL", "React", "RBAC", "Real-time updates", "Sales pipelines", "Quoting", "Reporting"]
-        },
-        {
-          "name": "កម្មវិធីត្រួតពិនិត្យដោយឪពុកម្តាយ",
-          "summary": "កម្មវិធីដែលប្រើ LLM លើទិន្នន័យរសើប ត្រូវបានរចនាដោយផ្តោតលើឯកជនភាព៖ ដំណើរការលើឧបករណ៍ផ្ទាល់ឱ្យបានច្រើនបំផុត ផ្ញើទិន្នន័យតិចបំផុតទៅ LLM មិនរក្សាទុកខ្លឹមសារដើមរបស់កុមារ និងមានតម្លាភាពជាមួយការយល់ព្រមពីមាតាបិតា។ ការបង្ហាញប្រើតែទិន្នន័យសំយោគប៉ុណ្ណោះ។",
-          "role": "{{TODO: តួនាទី}}",
-          "stack": ["{{TODO: stack}}"]
-        },
-        {
-          "name": "devops-lab",
-          "summary": "Repo សាធារណៈដែលមានកម្មវិធី containerized និង CI/CD pipelines ដែលខ្ញុំបង្កើតពេលរៀន DevOps។ {{TODO: តំណ និងស្ថានភាព}}",
-          "role": "{{TODO: តួនាទី}}",
-          "stack": ["Docker", "GitHub Actions", "Terraform", "AWS"]
+          "summary": "ប្រព័ន្ធគ្រប់គ្រងការសិក្សា ដែលគាំទ្រការដាក់កិច្ចការ ការវាយតម្លៃស្វ័យប្រវត្តិ មតិកែលម្អ និងការសហការក្នុងថ្នាក់។",
+          "role": "ដឹកនាំការអភិវឌ្ឍ Frontend និងសម្របសម្រួលគម្រោង ដោយបម្លែងលំហូរការងារសិក្សាទៅជាមុខងារសម្រាប់អ្នកប្រើប្រាស់ និងសម្របសម្រួលការងារក្រុម។",
+          "stack": ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "Docker"]
         }
       ]
     },
     "infrastructure": {
       "id": "infrastructure",
-      "body": "Planet 2",
-      "label": "ហេដ្ឋារចនាសម្ព័ន្ធ",
-      "intro": "ជំនាញ និងកម្រិតដែលពិតប្រាកដ។",
+      "body": "ជំនាញ",
+      "label": "ជំនាញបច្ចេកទេស",
+      "intro": "បច្ចេកវិទ្យាដែលខ្ញុំបានប្រើក្នុងការសិក្សា កម្មសិក្សា និងគម្រោង។",
       "skills": [
-        { "name": "CI/CD", "level": "{{TODO: កម្រិត}}" },
-        { "name": "Infrastructure as code", "level": "{{TODO: កម្រិត}}" },
-        { "name": "Cloud", "level": "{{TODO: កម្រិត}}" },
-        { "name": "Linux", "level": "{{TODO: កម្រិត}}" },
-        { "name": "Networking", "level": "{{TODO: កម្រិត}}" }
+        { "name": "Programming Languages", "level": "TypeScript, JavaScript, Python, Dart, SQL, Java" },
+        { "name": "Frontend & Mobile", "level": "React, Next.js, Flutter, Tailwind CSS" },
+        { "name": "Backend & APIs", "level": "NestJS, FastAPI, Node.js, REST APIs, RBAC" },
+        { "name": "Data & AI", "level": "PostgreSQL, Redis, MongoDB, ML, BM25, OCR, NLP" },
+        { "name": "Engineering Workflow", "level": "Git, Docker, Docker Compose, GitHub Actions, CI/CD, Testing" }
       ]
     },
     "flightRecord": {
       "id": "flight-record",
-      "body": "Planet 3",
-      "label": "កំណត់ត្រាដំណើរ",
-      "intro": "បទពិសោធន៍ និងការអប់រំ។",
+      "body": "បទពិសោធន៍",
+      "label": "ដំណើរអាជីព",
+      "intro": "បទពិសោធន៍ផ្នែកវិស្វកម្ម ការសម្របសម្រួល និងភាពជាអ្នកដឹកនាំ។",
       "entries": [
         {
-          "title": "កម្មសិក្សា CABS Consulting",
-          "dates": "{{TODO: កាលបរិច្ឆេទ}}",
-          "summary": "{{TODO: ការងារដែលបានធ្វើ}}"
+          "title": "Software Developer Intern — CAMBODIASOFT",
+          "dates": "២០២៦",
+          "summary": "ធ្វើការក្នុងក្រុមពីរនាក់លើប្រព័ន្ធ CRM។ ចូលរួមវិភាគតម្រូវការ រចនាមូលដ្ឋានទិន្នន័យ បង្កើត NestJS API ភ្ជាប់ React Interface ធ្វើ Integration Testing និងរៀបចំសម្រាប់ Deployment។"
         },
         {
-          "title": "តួនាទីជាអ្នកដឹកនាំក្រុម",
-          "dates": "{{TODO: កាលបរិច្ឆេទ}}",
-          "summary": "{{TODO: ទីកន្លែង និងការងារ}}"
+          "title": "អ្នកសម្របសម្រួលគម្រោងក្រៅម៉ោង — Jakrah Studio",
+          "dates": "ការសម្របសម្រួលគម្រោង",
+          "summary": "គាំទ្រការសម្របសម្រួលគម្រោង និងការទំនាក់ទំនង ដើម្បីឱ្យការងារ ក្រុមការងារ និងសកម្មភាពប្រតិបត្តិការមានភាពស៊ីសង្វាក់គ្នា។"
         },
         {
-          "title": "ភាពជាអ្នកដឹកនាំស្ម័គ្រចិត្ត",
-          "dates": "{{TODO: កាលបរិច្ឆេទ}}",
-          "summary": "{{TODO: ទីកន្លែង និងការងារ}}"
+          "title": "ប្រធានផ្នែកគម្រោង និងព្រឹត្តិការណ៍ — CADT Student Association",
+          "dates": "ភាពជាអ្នកដឹកនាំនិស្សិត",
+          "summary": "ដឹកនាំការសម្របសម្រួលគម្រោង និងព្រឹត្តិការណ៍ គាំទ្រការរៀបចំផែនការ ការសហការក្រុម និងការអនុវត្តសកម្មភាពនិស្សិត។"
         },
         {
-          "title": "វិស្វកម្មសូហ្វតវែរ CADT",
-          "dates": "{{TODO: កាលបរិច្ឆេទ}}",
-          "summary": "បណ្ឌិត្យសភាបច្ចេកវិទ្យាឌីជីថលកម្ពុជា ភ្នំពេញ។ {{TODO: ព័ត៌មានលម្អិត}}"
+          "title": "Leadership Program Coach — CADT",
+          "dates": "២០២៦ — បច្ចុប្បន្ន",
+          "summary": "ណែនាំនិស្សិតឆ្នាំទី១អំពីការសម្របខ្លួនក្នុងការសិក្សា ការកំណត់គោលដៅ ការអភិវឌ្ឍខ្លួន និងទិសដៅអាជីពដំបូង។"
+        },
+        {
+          "title": "BCS Software Engineering — CADT",
+          "dates": "រំពឹងថានឹងបញ្ចប់នៅឆ្នាំ ២០២៧",
+          "summary": "Cambodia Academy of Digital Technology, ភ្នំពេញ។ មុខវិជ្ជាផ្តោតលើ Software Engineering, Data Science, Machine Learning និង Database Systems។"
         }
       ]
     },
     "credentials": {
       "id": "credentials",
-      "body": "Planet 4",
-      "label": "វិញ្ញាបនបត្រ",
-      "intro": "គ្មានអ្វីត្រូវបានអះអាងថាទទួលបានទេ រហូតដល់ខ្ញុំប្រឡងជាប់។",
+      "body": "ការអភិវឌ្ឍ",
+      "label": "ចំណុចផ្តោតលើការរៀន",
+      "intro": "ជំនាញដែលខ្ញុំបន្តអភិវឌ្ឍតាមរយៈការសិក្សា និងគម្រោងអនុវត្តជាក់ស្តែង។",
       "items": [
-        { "name": "Terraform Associate", "status": "planned" },
-        { "name": "GitHub Actions", "status": "planned" },
-        { "name": "AWS Cloud Practitioner", "status": "planned" },
-        { "name": "CLLMSP (AI security)", "status": "planned" },
-        { "name": "KCNA", "status": "planned" },
-        { "name": "CCNA 1 coursework", "status": "{{TODO: ស្ថានភាព}}" }
+        { "name": "Applied Data Science", "status": "in-progress" },
+        { "name": "Information Retrieval & NLP", "status": "in-progress" },
+        { "name": "Software Architecture & API Design", "status": "in-progress" },
+        { "name": "CI/CD & Containerization", "status": "in-progress" }
       ],
-      "languages": "បារាំង (កំពុងរៀន)"
+      "languages": "ភាសា៖ ខ្មែរ · អង់គ្លេស"
     },
     "comms": {
       "id": "comms",
-      "body": "Station",
-      "label": "ទំនាក់ទំនង",
-      "intro": "សូមទាក់ទងមក។",
+      "body": "ទំនាក់ទំនង",
+      "label": "ភ្ជាប់ទំនាក់ទំនង",
+      "intro": "តោះភ្ជាប់ទំនាក់ទំនង និងបង្កើតអ្វីដែលមានប្រយោជន៍។",
       "links": [
-        { "label": "អ៊ីមែល", "href": "{{TODO: email link}}" },
-        { "label": "GitHub", "href": "{{TODO: GitHub URL}}" },
-        { "label": "LinkedIn", "href": "{{TODO: LinkedIn URL}}" },
-        { "label": "ទាញយក CV", "href": "{{TODO: CV PDF path}}" }
+        { "label": "អ៊ីមែល", "href": "mailto:satpanha618@gmail.com" },
+        { "label": "GitHub", "href": "https://github.com/satpanha" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sat-panha/" },
+        { "label": "Portfolio ចម្បង", "href": "/" }
       ]
     }
   }

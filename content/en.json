@@ -1,151 +1,153 @@
 {
   "meta": {
-    "title": "Sat Panha — Mission Control",
-    "description": "Portfolio of Sat Panha, Software Engineering student at CADT aiming for a DevOps internship."
+    "title": "Sat Panha — Software Developer & Applied Data Science",
+    "description": "Portfolio of Sat Panha, a Software Engineering student at CADT working across full-stack development and applied data science."
   },
   "ui": {
-    "missionControl": "Mission Control",
+    "missionControl": "Mission Control — 3D experiment",
     "flatView": "Flat view",
     "threeDView": "3D view",
-    "loadingScene": "Initializing 3D solar system...",
+    "loadingScene": "Initializing the 3D experience...",
     "language": "Language",
     "skipToContent": "Skip to content",
     "sections": "Sections",
     "overview": "Overview",
-    "allBodies": "All bodies",
-    "focusedBody": "Focused body",
-    "systemOverview": "Solar system overview — select a body",
+    "allBodies": "All sections",
+    "focusedBody": "Selected section",
+    "systemOverview": "Select a section to explore",
     "keyHintsLabel": "Keyboard controls",
-    "keyHintsSelect": "1–6 select body",
+    "keyHintsSelect": "1–6 select section",
     "keyHintsCycle": "←/→ cycle",
     "keyHintsReset": "Esc overview",
-    "prevBody": "Previous body",
-    "nextBody": "Next body",
+    "prevBody": "Previous section",
+    "nextBody": "Next section",
     "closePanel": "Return to overview (Esc)",
-    "telemetryTitle": "Telemetry",
-    "telemetryNoData": "No telemetry available",
+    "telemetryTitle": "Build telemetry",
+    "telemetryNoData": "No deployment telemetry available",
     "telemetryCommit": "Commit",
     "telemetryDeployedAt": "Deployed",
     "telemetryPipeline": "Pipeline",
     "telemetryLighthouse": "Lighthouse",
     "inProgress": "In progress",
     "planned": "Planned",
-    "role": "My role",
-    "stack": "Stack",
-    "level": "Level"
+    "role": "My contribution",
+    "stack": "Technologies"
   },
   "sections": {
     "home": {
       "id": "home",
-      "body": "Sun",
-      "label": "Home",
+      "body": "Home",
+      "label": "Introduction",
       "name": "Sat Panha",
-      "headline": "Aspiring DevOps engineer",
-      "pitch": "Software Engineering student at CADT, Phnom Penh. {{TODO: one-line pitch in your own words}}",
+      "headline": "Software Developer | Full-Stack Development & Applied Data Science",
+      "pitch": "Software Engineering student at CADT. I build full-stack applications and data-driven prototypes, with an interest in reliable systems and practical solutions.",
       "links": [
-        { "label": "Email", "href": "{{TODO: email link}}" },
-        { "label": "GitHub", "href": "{{TODO: GitHub URL}}" },
-        { "label": "LinkedIn", "href": "{{TODO: LinkedIn URL}}" }
+        { "label": "Email", "href": "mailto:satpanha618@gmail.com" },
+        { "label": "GitHub", "href": "https://github.com/satpanha" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sat-panha/" }
       ]
     },
     "missions": {
       "id": "missions",
-      "body": "Planet 1",
-      "label": "Missions",
-      "intro": "Case studies.",
+      "body": "Work",
+      "label": "Selected projects",
+      "intro": "Projects across software, data, and applied AI.",
       "projects": [
         {
+          "name": "AI Traffic Detection & Adaptive Control",
+          "summary": "A four-camera traffic monitoring prototype that detects and counts vehicles, then adjusts green-light duration according to traffic volume.",
+          "role": "Prepared UA-DETRAC data, evaluated YOLOv5 and YOLOv8, and developed the Python/OpenCV/PyTorch prototype and adaptive timing logic.",
+          "stack": ["Python", "YOLOv5", "YOLOv8", "OpenCV", "PyTorch", "PySide6"]
+        },
+        {
+          "name": "LegalRAG — Khmer Legal Search",
+          "summary": "A Khmer-first legal search and question-answering project focused on making Cambodian legal documents easier to retrieve and understand.",
+          "role": "Own the BM25 baseline, including OCR text cleanup, Khmer normalization, metadata restoration, article indexing, and retrieval evaluation.",
+          "stack": ["Python", "BM25", "OCR", "Khmer text processing", "Information Retrieval"]
+        },
+        {
+          "name": "Multi-tenant CRM Platform",
+          "summary": "A customer and sales management platform developed in a two-person team across a six-sprint Agile delivery cycle. Employer project details remain private.",
+          "role": "Contributed to requirements analysis, PostgreSQL schema design, NestJS APIs, React/TypeScript workflows, integration testing, and deployment preparation.",
+          "stack": ["NestJS", "React", "TypeScript", "PostgreSQL", "Redis", "Docker"]
+        },
+        {
           "name": "Domrov LMS",
-          "summary": "{{TODO: what it is and who it is for}}",
-          "role": "{{TODO: your role}}",
-          "stack": ["{{TODO: stack}}"]
-        },
-        {
-          "name": "Multi-tenant CRM",
-          "summary": "Employer project. Architecture and my role only; no client names, data or screenshots.",
-          "role": "{{TODO: your role in one or two sentences}}",
-          "stack": ["NestJS", "PostgreSQL", "React", "RBAC", "Real-time updates", "Sales pipelines", "Quoting", "Reporting"]
-        },
-        {
-          "name": "Parental-control app",
-          "summary": "An app that uses an LLM on sensitive data, designed privacy-first: on-device processing where possible, minimal data sent to any LLM, no raw child content stored, transparent monitoring with explicit parental consent. Demos use synthetic data only.",
-          "role": "{{TODO: your role}}",
-          "stack": ["{{TODO: stack}}"]
-        },
-        {
-          "name": "devops-lab",
-          "summary": "A public repo of containerized apps and CI/CD pipelines built while learning DevOps. {{TODO: link and status once published}}",
-          "role": "{{TODO: your role}}",
-          "stack": ["Docker", "GitHub Actions", "Terraform", "AWS"]
+          "summary": "A learning management platform designed to support assignment submission, automated evaluation, feedback, and class collaboration.",
+          "role": "Led frontend development and project coordination, translating academic workflows into user-facing features and coordinating team delivery.",
+          "stack": ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "Docker"]
         }
       ]
     },
     "infrastructure": {
       "id": "infrastructure",
-      "body": "Planet 2",
-      "label": "Infrastructure",
-      "intro": "Skills with honest proficiency levels.",
+      "body": "Toolkit",
+      "label": "Technical skills",
+      "intro": "Technologies I have used in coursework, internship work, and projects.",
       "skills": [
-        { "name": "CI/CD", "level": "{{TODO: honest level}}" },
-        { "name": "Infrastructure as code", "level": "{{TODO: honest level}}" },
-        { "name": "Cloud", "level": "{{TODO: honest level}}" },
-        { "name": "Linux", "level": "{{TODO: honest level}}" },
-        { "name": "Networking", "level": "{{TODO: honest level}}" }
+        { "name": "Languages", "level": "TypeScript, JavaScript, Python, Dart, SQL, Java" },
+        { "name": "Frontend & mobile", "level": "React, Next.js, Flutter, Tailwind CSS" },
+        { "name": "Backend & APIs", "level": "NestJS, FastAPI, Node.js, REST APIs, RBAC" },
+        { "name": "Data & AI", "level": "PostgreSQL, Redis, MongoDB, ML, BM25, OCR, NLP" },
+        { "name": "Engineering workflow", "level": "Git, Docker, Docker Compose, GitHub Actions, CI/CD, testing" }
       ]
     },
     "flightRecord": {
       "id": "flight-record",
-      "body": "Planet 3",
-      "label": "Flight Record",
-      "intro": "Experience and education.",
+      "body": "Experience",
+      "label": "Professional journey",
+      "intro": "Engineering, coordination, and leadership experience.",
       "entries": [
         {
-          "title": "Internship, CABS Consulting",
-          "dates": "{{TODO: dates}}",
-          "summary": "{{TODO: what you did; CI described accurately: local pre-commit checks with Husky, CI on GitHub}}"
+          "title": "Software Developer Intern — CAMBODIASOFT",
+          "dates": "2026",
+          "summary": "Worked in a two-person team on a CRM platform. Contributed to requirements analysis, relational database design, NestJS APIs, React interfaces, integration testing, and deployment preparation."
         },
         {
-          "title": "Team-lead roles",
-          "dates": "{{TODO: dates}}",
-          "summary": "{{TODO: where and what}}"
+          "title": "Part-time Project Coordinator — Jakrah Studio",
+          "dates": "Project coordination",
+          "summary": "Supported project coordination and communication, helping keep tasks, people, and delivery activities aligned."
         },
         {
-          "title": "Volunteer leadership",
-          "dates": "{{TODO: dates}}",
-          "summary": "{{TODO: where and what}}"
+          "title": "Head of Project & Event Department — CADT Student Association",
+          "dates": "Student leadership",
+          "summary": "Led project and event coordination, supporting planning, team alignment, and execution of student activities."
         },
         {
-          "title": "Software Engineering, CADT",
-          "dates": "{{TODO: dates}}",
-          "summary": "Cambodia Academy of Digital Technology, Phnom Penh. {{TODO: degree details}}"
+          "title": "Leadership Program Coach — CADT",
+          "dates": "2026 — Present",
+          "summary": "Coaching first-year students on academic adjustment, goal-setting, personal development, and early career direction."
+        },
+        {
+          "title": "BCS Software Engineering — CADT",
+          "dates": "Expected 2027",
+          "summary": "Cambodia Academy of Digital Technology, Phnom Penh. Academic focus includes software engineering, data science, machine learning, and database systems."
         }
       ]
     },
     "credentials": {
       "id": "credentials",
-      "body": "Planet 4",
-      "label": "Credentials",
-      "intro": "Nothing here is claimed as earned until I pass it.",
+      "body": "Development",
+      "label": "Learning focus",
+      "intro": "Areas I continue to develop through coursework and practical projects.",
       "items": [
-        { "name": "Terraform Associate", "status": "planned" },
-        { "name": "GitHub Actions", "status": "planned" },
-        { "name": "AWS Cloud Practitioner", "status": "planned" },
-        { "name": "CLLMSP (AI security)", "status": "planned" },
-        { "name": "KCNA", "status": "planned" },
-        { "name": "CCNA 1 coursework", "status": "{{TODO: completed or in progress}}" }
+        { "name": "Applied Data Science", "status": "in-progress" },
+        { "name": "Information Retrieval & NLP", "status": "in-progress" },
+        { "name": "Software Architecture & API Design", "status": "in-progress" },
+        { "name": "CI/CD & Containerization", "status": "in-progress" }
       ],
-      "languages": "French (learning)"
+      "languages": "Languages: Khmer · English"
     },
     "comms": {
       "id": "comms",
-      "body": "Station",
-      "label": "Comms",
-      "intro": "Get in touch.",
+      "body": "Contact",
+      "label": "Connect",
+      "intro": "Let’s connect and build something useful.",
       "links": [
-        { "label": "Email", "href": "{{TODO: email link}}" },
-        { "label": "GitHub", "href": "{{TODO: GitHub URL}}" },
-        { "label": "LinkedIn", "href": "{{TODO: LinkedIn URL}}" },
-        { "label": "CV download", "href": "{{TODO: CV PDF path, public version}}" }
+        { "label": "Email", "href": "mailto:satpanha618@gmail.com" },
+        { "label": "GitHub", "href": "https://github.com/satpanha" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/in/sat-panha/" },
+        { "label": "Main portfolio", "href": "/" }
       ]
     }
   }

@@ -1,84 +1,74 @@
-# PORTFOLIO_SPEC.md: Sat Panha, "Mission Control" portfolio
+# Portfolio Specification — Sat Panha
 
-Read this whole file before writing code. Work in the stages listed at the end. After each stage: run the build and the tests, then stop and summarize what changed.
+## 1. Purpose and audience
 
-## 1. Goal and audience
+Build a professional, recruiter-friendly portfolio for Sat Panha, a Software Engineering student at the Cambodia Academy of Digital Technology (CADT).
 
-- **Owner:** Sat Panha, Software Engineering student at CADT (Phnom Penh), aiming for a **DevOps intern** role (6 months), then a full DevOps role.
-- **Audience:** hiring managers and engineers in Cambodia and remote. They spend about 60 seconds, so the key facts must be reachable fast.
-- **Concept:** an interactive 3D solar system inspired by NASA's "Eyes on the Solar System": dark HUD, thin orbit lines, monospace labels, smooth camera flights between bodies. This is *inspired by*, not a copy. Do not copy NASA Eyes code, assets or layout. Use only textures that are CC0 or public domain, and record each source in `CREDITS.md`.
+**Professional positioning:** Software Developer | Full-Stack Development & Applied Data Science.
 
-## 2. Hard content rules
+**Primary audience:** recruiters, engineering managers, and technical teams evaluating internship and early-career candidates in software engineering, data engineering, and applied AI.
 
-- **Never include:** the Ministry of Education, Youth & Sport (MOEYS) sports-platform work, phone number, home address.
-- Do not claim any certification as earned. Show them as "in progress" or "planned".
-- The CRM is employer work: describe architecture and my role only (NestJS, PostgreSQL, React, RBAC, real-time updates, sales pipelines, quoting, reporting). No client names, data or screenshots.
-- All text lives in `content/en.json` and `content/km.json`. Placeholders look like `{{TODO: ...}}`. Never invent facts: leave the placeholder.
+The main experience must communicate the candidate's role, strongest projects, technical capabilities, and contact information within the first minute.
 
-## 3. Sections ("bodies")
+## 2. Product direction
 
-| Body | Section | Content |
-|---|---|---|
-| Sun | Home | Name, headline "Aspiring DevOps engineer", one-line pitch, key links |
-| Planet 1 | Missions (Projects) | Case studies: Domrov LMS, Multi-tenant CRM, parental-control app, devops-lab |
-| Planet 2 | Infrastructure (Skills) | CI/CD, IaC, cloud, Linux, networking, with honest proficiency levels |
-| Planet 3 | Flight Record (Experience) | CABS Consulting internship, team-lead roles, volunteer leadership, education |
-| Planet 4 | Credentials | Planned or in-progress certifications, CCNA 1 coursework |
-| Station | Comms (Contact) | Email, GitHub, LinkedIn, CV download |
+- The root route (/) is the primary professional portfolio.
+- The visual language is editorial, clean, accessible, and responsive.
+- The existing 3D solar-system concept remains available as an optional experiment at /mission-control/.
+- The accessible text version of that experiment remains at /flat/.
+- The primary portfolio must not require WebGL, animation, or interaction to understand the candidate's experience.
 
-A **Telemetry** panel (HUD corner) shows live build info: last deploy time, commit SHA, pipeline status and Lighthouse score. It reads from a generated `public/telemetry.json` written by the pipeline.
+## 3. Content and factual integrity
 
-## 4. Stack
+- Use the professional positioning above consistently.
+- Highlight full-stack engineering, applied data science, information retrieval, and practical machine-learning work.
+- Keep employer CRM work high-level. Do not publish customer names, internal data, screenshots, credentials, or proprietary implementation details.
+- Do not publish personal phone numbers or residential addresses.
+- Do not invent metrics, dates, certifications, proficiency levels, project outcomes, or public repository links.
+- Use public repository links only when the repository is known to be public.
+- Present ongoing work as ongoing and distinguish prototypes from production systems.
+- Keep the English and Khmer versions aligned in meaning.
+- The root portfolio content lives in content/portfolio.ts. The existing 3D experiment content lives in content/en.json and content/km.json.
 
-- Next.js (App Router) + TypeScript, **static export** (`output: "export"`) so it can be hosted on S3 + CloudFront.
-- three.js via `@react-three/fiber` + `@react-three/drei`. Tailwind for the HUD. `next-intl` or an equivalent for English and Khmer.
-- Fonts: a monospace for HUD labels; **Noto Sans Khmer** (or similar) for Khmer text. Verify Khmer renders correctly in both views.
+## 4. Main portfolio sections
 
-## 5. UX requirements
+1. **Hero:** name, professional headline, concise positioning, location, education, and clear contact/work calls to action.
+2. **Selected work:** AI Traffic Detection & Adaptive Control, LegalRAG, Multi-tenant CRM, and Domrov LMS. Each entry describes the problem, contribution, and technology.
+3. **Experience:** CAMBODIASOFT internship, project coordination, student leadership, and coaching.
+4. **About:** education, engineering approach, and collaboration style.
+5. **Technical toolkit:** programming languages, frontend/mobile, backend/API, data/AI, engineering workflow, and product delivery.
+6. **Contact:** email, GitHub, and LinkedIn.
 
-- Camera flies to a body on click or on keyboard (1–6 keys, arrow keys, Esc to return). A side panel shows that section's content.
-- **"Flat view" toggle** (and `/flat` route) renders the same content as a plain, fast, accessible page. This is the default for crawlers, mobile low-power devices and anyone with `prefers-reduced-motion`.
-- Language switch EN / ខ្មែរ, persisted. French is not offered as a site language yet; only mention "French (learning)".
-- Mobile: touch orbit controls, reduced geometry, no heavy post-processing.
-- Accessibility: keyboard reachable, visible focus, ARIA labels on bodies, sufficient contrast, no information conveyed only by 3D.
-- Performance budget: first interactive under 3 s on mid-range mobile over 4G; total JS under 350 kB gzipped excluding the lazy-loaded 3D scene; textures compressed (KTX2 or optimized JPG); Lighthouse performance 85+ on the flat view.
+## 5. Technical foundation
 
-## 6. Visual design tokens
+- Next.js App Router and TypeScript.
+- React with the existing English/Khmer locale provider.
+- Static export (output: "export") for straightforward hosting.
+- Responsive CSS with semantic HTML and keyboard-visible focus states.
+- Noto Sans Khmer for Khmer text; Inter and IBM Plex Mono for Latin text and technical labels.
+- Keep the 3D experience isolated from the primary page so the main portfolio remains lightweight.
 
-- Background near-black navy (`#05070d`), text soft white, accent cyan (`#5cd6ff`), secondary amber (`#ffb454`), error red.
-- 1px hairline borders, uppercase monospace micro-labels, subtle glow only on interactive bodies.
-- Orbit trails are thin and low-opacity. A starfield sits in the background with light parallax.
+## 6. UX and accessibility
 
-## 7. DevOps requirements (this is part of the portfolio's proof)
+- Responsive from mobile to desktop.
+- Clear navigation with working section anchors.
+- Meaningful heading hierarchy and semantic landmarks.
+- All external links identify their destination and open safely.
+- Language switching must preserve the current page and remain keyboard accessible.
+- Respect prefers-reduced-motion.
+- Do not rely on color alone to communicate status.
+- Ensure the primary content remains available without JavaScript-heavy 3D rendering.
 
-Build these as real, working parts of the repo:
+## 7. Quality checks
 
-1. **Husky + lint-staged**: pre-commit runs lint and typecheck; commit-msg uses commitlint (conventional commits).
-2. **Dockerfile** (multi-stage, non-root) that builds the static site and serves it with nginx, plus `docker-compose.yml` for local use.
-3. **GitHub Actions** workflows:
-   - `ci.yml`: install with cache → lint → typecheck → unit tests → build → Lighthouse CI → Trivy image scan.
-   - `deploy.yml`: on main, build and sync to S3, invalidate CloudFront. Authenticate to AWS with **OIDC** (no long-lived keys). Use a GitHub Environment with a manual approval step for production.
-   - Write telemetry (`commit SHA`, `deployed_at`, `pipeline status`) into `public/telemetry.json` during the build.
-4. **Terraform** in `/infra`: S3 bucket (private) + CloudFront (OAC) + ACM certificate + Route 53 or external DNS notes + the GitHub OIDC role. Remote state in S3 with locking. Include `terraform fmt`/`validate` in CI.
-5. **Monitoring:** an uptime check (any free service) and a `/status` page that reads `telemetry.json`.
-6. `docs/ARCHITECTURE.md` with a diagram of commit → CI → image/scan → deploy → CloudFront, and a `README.md` that explains how to run, test and deploy.
+Before merging changes, run:
 
-If AWS is not yet available, finish everything else and make the deploy workflow target a local Docker run, with the AWS parts behind a documented flag. Do not hard-code secrets, account IDs or domains.
+~~~bash
+npm run lint
+npm run typecheck
+npm test
+npm run check:forbidden
+npm run build
+~~~
 
-## 8. Acceptance criteria
-
-- `npm run lint && npm run typecheck && npm test && npm run build` all pass.
-- Every section is reachable by mouse, touch and keyboard, and has a flat-view equivalent.
-- No MOEYS content, phone number or home address exists anywhere in the repo (add a CI grep check for these strings).
-- Khmer text renders correctly; switching language does not reset the camera.
-- Lighthouse CI passes the budgets in section 5.
-- `terraform validate` passes and the deploy workflow has run at least once on a test environment.
-
-## 9. Build stages (stop and summarize after each)
-
-1. Scaffold the repo, tooling, Husky, content files, and the flat view with all sections.
-2. Add the 3D scene: starfield, sun, planets, orbits, camera flights, side panel, keyboard controls.
-3. Add the HUD, the English and Khmer switch, the mobile fallback and reduced-motion handling.
-4. Add the Dockerfile, CI workflow, Lighthouse and Trivy.
-5. Add Terraform, the deploy workflow with OIDC, the telemetry panel and the status page.
-6. Polish: accessibility audit, performance pass, `CREDITS.md`, the README and architecture doc.
+Also review the site at mobile and desktop widths, verify both languages, check every link, and confirm the static export contains the root and /mission-control/ routes.
