@@ -1,22 +1,42 @@
-# Mission Control — Sat Panha's portfolio
+# Sat Panha Portfolio
 
-Interactive solar-system portfolio (Next.js static export). Built in stages; see the spec for the plan.
+A bilingual professional portfolio built with Next.js, TypeScript, and React.
 
-**Status:** Stage 3 of 6 — Mission Control HUD (corner panels, focused body readout, key hints, `/telemetry.json` reader), persisted EN/ខ្មែរ switch in HUD, mobile/low-power/WebGL fallback, and reduced-motion handling.
+## Routes
 
-## Run
+- / — Primary professional portfolio for recruiters and engineering teams.
+- /mission-control/ — Optional interactive 3D solar-system portfolio experiment.
+- /flat/ — Accessible text-first version of the 3D experiment.
 
-```bash
+## Run locally
+
+~~~bash
 npm install
-npm run dev          # http://localhost:3000  (flat view at /flat)
-npm run lint && npm run typecheck && npm test && npm run build
-npm run check:forbidden   # fails if forbidden strings appear in the repo
-```
+npm run dev
+~~~
+
+Open http://localhost:3000.
+
+## Checks
+
+~~~bash
+npm run lint
+npm run typecheck
+npm test
+npm run check:forbidden
+npm run build
+~~~
 
 ## Content
 
-All text lives in `content/en.json` and `content/km.json`. Unfinished facts are `{{TODO: ...}}` placeholders and render in amber so they cannot be mistaken for real content. Fill them in; never guess.
+- content/portfolio.ts contains the primary portfolio copy in English and Khmer.
+- content/en.json and content/km.json contain the secondary Mission Control experience.
+- Keep the English and Khmer versions consistent.
+- Do not invent project metrics, dates, credentials, proficiency levels, or repository links.
+- Keep employer work high-level and do not publish proprietary information.
 
-## Local hooks vs CI
+## Deployment
 
-Husky runs **locally** before a commit (lint-staged + typecheck, and commitlint on the message). Local hooks can be skipped (`--no-verify`), so the same checks run again **server-side in CI** (added in Stage 4), which is the real gate.
+The project uses Next.js static export (output: "export"). Deploy the generated out/ directory on a static hosting provider that supports Next.js exported sites. For Vercel, connect this repository and use the repository root as the project root.
+
+The /mission-control/ route is optional and should never block access to the primary portfolio.

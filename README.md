@@ -1,44 +1,50 @@
-<!-- Put this in a repo named exactly like your username (satpanha/satpanha) as README.md -->
-<!-- Lines marked TODO are things only you can confirm. Delete the comments before publishing. -->
-
 # Hi, I'm Sat Panha 👋
 
-**Aspiring DevOps engineer** · Software Engineering student at CADT · Phnom Penh, Cambodia 🇰🇭
+**Software Developer | Full-Stack Development & Applied Data Science**
 
-I build software and I care about the road from commit to production: fast, automated, and safe.
+I'm a Software Engineering student at the Cambodia Academy of Digital Technology (CADT), based in Phnom Penh, Cambodia. I build full-stack applications and data-driven prototypes, with a focus on practical problem-solving, reliable systems, and clear product workflows.
 
-## 🚀 What I'm working on
+## What I work on
 
-- **Parental-control mobile app**: uses an LLM to flag sensitive content on a child's device, designed privacy-first, with CI/CD from day one.
-- **`devops-lab`**: hands-on pipelines (GitHub Actions → containers → AWS), provisioned with Terraform. <!-- TODO: create this repo, then link it -->
+- **Full-stack development:** React, Next.js, TypeScript, NestJS, FastAPI, and PostgreSQL.
+- **Applied data science:** Python, data preprocessing, machine learning, information retrieval, and NLP.
+- **Engineering delivery:** API design, database design, testing, Docker, and CI/CD.
+- **Team delivery:** requirements analysis, project coordination, and collaborative software development.
 
-## 🌱 Currently learning
+## Selected projects
 
-Terraform · AWS · GitHub Actions · Docker · Kubernetes · LLM/AI security · French 🇫🇷
+| Project | Focus |
+| --- | --- |
+| [AI Traffic Detection & Adaptive Control](https://github.com/CPF-CADT/object-detection-for-traffic-using-yolo) | YOLOv5/YOLOv8 vehicle detection, multi-camera counting, and adaptive signal timing |
+| **LegalRAG** | Khmer legal document processing and BM25-based information retrieval |
+| **Multi-tenant CRM** | Full-stack CRM development with NestJS, React, PostgreSQL, and Redis; internship work is private |
+| **Domrov LMS** | Learning management platform; frontend leadership and project coordination |
 
-## 🧰 Toolbox
+## Experience
 
-- **Languages:** TypeScript, Python
-- **Web:** React, NestJS, PostgreSQL
-- **Workflow:** Git, GitHub, Husky pre-commit checks <!-- TODO: add GitHub Actions only if you used it for CI -->
-- **Foundations:** Linux, Windows, networking (Cisco CCNA 1 coursework)
+- **Software Developer Intern — CAMBODIASOFT** (2026)
+- **Part-time Project Coordinator — Jakrah Studio**
+- **Head of Project & Event Department — CADT Student Association**
+- **Leadership Program Coach — CADT** (2026–Present)
 
-## 🎯 Certifications
+## Technology
 
-In progress / planned: Terraform Associate · GitHub Actions · AWS Cloud Practitioner · CLLMSP
+**Languages:** TypeScript · JavaScript · Python · Dart · SQL · Java
 
-## 🏗️ Selected projects
+**Frontend:** React · Next.js · Flutter · Tailwind CSS
 
-| Project | What it is |
-|---|---|
-| **Domrov LMS** | Learning management system; I led the team and built the frontend. <!-- TODO: link repo --> |
-| **Multi-tenant CRM** | Internship project: NestJS, PostgreSQL, React, RBAC, sales pipelines, quoting. Private repo. |
-| **devops-lab** | CI/CD and infrastructure-as-code experiments. <!-- TODO: link --> |
+**Backend:** NestJS · FastAPI · Node.js · REST APIs · Authentication · RBAC
 
-## 🌐 Languages
+**Data & AI:** PostgreSQL · Redis · MongoDB · Machine Learning · BM25 · OCR · NLP
 
-Khmer (native) · English (professional working) · French (learning)
+**Engineering:** Git · Docker · Docker Compose · GitHub Actions · CI/CD · API Testing
 
-## 📫 Find me
+## Connect
 
-[Portfolio](https://panha-portfolio-six.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sat-panha/)
+- [LinkedIn](https://www.linkedin.com/in/sat-panha/)
+- [GitHub](https://github.com/satpanha)
+- Email: [satpanha618@gmail.com](mailto:satpanha618@gmail.com)
+
+---
+
+I value thoughtful engineering, continuous learning, and building software that solves real problems.

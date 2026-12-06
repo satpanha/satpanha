@@ -7,7 +7,6 @@ import { useLocale } from "@/lib/locale";
 import { isPlaceholder } from "@/lib/content";
 
 function Text({ value }: { value: string }) {
-  // Placeholders are shown visibly so unfinished content is never mistaken for fact.
   return isPlaceholder(value) ? <span className="text-accent2">{value}</span> : <>{value}</>;
 }
 
@@ -42,6 +41,9 @@ export function FlatView({ onSwitchTo3D }: FlatViewProps) {
       <header className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-3 border-b border-[var(--hairline)] px-4 py-4">
         <p className="micro">{c.ui.missionControl} / {c.ui.flatView}</p>
         <div className="flex flex-wrap items-center gap-2">
+          <Link href="/" className="micro border border-[var(--hairline)] px-3 py-1 text-muted hover:border-accent hover:text-fg">
+            Main portfolio
+          </Link>
           {onSwitchTo3D ? (
             <button
               type="button"
@@ -53,7 +55,7 @@ export function FlatView({ onSwitchTo3D }: FlatViewProps) {
             </button>
           ) : (
             <Link
-              href="/?view=3d"
+              href="/mission-control/?view=3d"
               aria-label={c.ui.threeDView}
               className="micro border border-accent bg-accent/10 px-3 py-1 text-fg hover:bg-accent/20"
             >
@@ -68,7 +70,7 @@ export function FlatView({ onSwitchTo3D }: FlatViewProps) {
         <ul className="flex flex-wrap gap-x-5 gap-y-1">
           {nav.map((n) => (
             <li key={n.id}>
-              <a className="micro underline underline-offset-4" href={`#${n.id}`}>
+              <a className="micro underline underline-offset-4" href={"#" + n.id}>
                 {n.body} · {n.label}
               </a>
             </li>

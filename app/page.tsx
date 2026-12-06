@@ -1,5 +1,5 @@
-import { SolarScene } from "@/components/SolarScene";
+import { ProfessionalPortfolio } from "@/components/ProfessionalPortfolio";
 
 export default function Home() {
-  return <SolarScene />;
+  return <ProfessionalPortfolio />;
 }

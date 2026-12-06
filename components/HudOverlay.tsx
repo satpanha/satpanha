@@ -38,7 +38,6 @@ export function HudOverlay({
 
   return (
     <>
-      {/* Top-Left Corner Panel: Mission Control Identity & Focused Body Readout */}
       <header
         data-hud-corner="top-left"
         className="pointer-events-auto fixed left-3 top-3 z-20 max-w-[calc(100vw-1.5rem)] border border-[var(--hairline)] bg-bg/90 px-3.5 py-2.5 backdrop-blur-sm sm:max-w-md"
@@ -47,7 +46,7 @@ export function HudOverlay({
           <button
             type="button"
             onClick={onOverview}
-            aria-label={`${c.ui.missionControl} — ${s.home.name} (${c.ui.overview})`}
+            aria-label={c.ui.missionControl + " — " + s.home.name + " (" + c.ui.overview + ")"}
             className="micro text-left hover:text-fg"
           >
             {c.ui.missionControl} // {s.home.name}
@@ -66,7 +65,7 @@ export function HudOverlay({
                 className="inline-block h-2 w-2 rounded-full"
                 style={{
                   backgroundColor: activeBody.color,
-                  boxShadow: reducedMotion ? "none" : `0 0 6px ${activeBody.color}`,
+                  boxShadow: reducedMotion ? "none" : "0 0 6px " + activeBody.color,
                 }}
                 aria-hidden="true"
               />
@@ -82,13 +81,18 @@ export function HudOverlay({
         </div>
       </header>
 
-      {/* Top-Right Corner Panel: Always-Visible Flat View Toggle & Language Switch */}
       <div
         role="region"
         aria-label={c.ui.missionControl}
         data-hud-corner="top-right"
         className="pointer-events-auto fixed right-3 top-3 z-20 flex flex-wrap items-center gap-2 border border-[var(--hairline)] bg-bg/90 px-3 py-2 backdrop-blur-sm"
       >
+        <Link
+          href="/"
+          className="micro border border-[var(--hairline)] px-2.5 py-1 text-muted hover:border-accent hover:text-fg"
+        >
+          Portfolio
+        </Link>
         <button
           type="button"
           onClick={onSwitchToFlat}
@@ -106,7 +110,6 @@ export function HudOverlay({
         <LanguageSwitch />
       </div>
 
-      {/* Bottom-Left Corner Panel: Telemetry Readout (/telemetry.json) */}
       <div
         data-hud-corner="bottom-left"
         className="pointer-events-auto fixed bottom-24 left-3 z-20 w-72 max-w-[calc(100vw-1.5rem)] sm:bottom-16"
@@ -114,7 +117,6 @@ export function HudOverlay({
         <TelemetryPanel initialData={initialTelemetry} />
       </div>
 
-      {/* Bottom-Right / Bottom Corner Panel: Body Selector & Keyboard Hints */}
       <nav
         id="solar-nav"
         aria-label={c.ui.sections}
@@ -128,12 +130,11 @@ export function HudOverlay({
                 type="button"
                 onClick={onOverview}
                 aria-pressed={activeId === null}
-                aria-label={`${c.ui.allBodies} (Esc)`}
-                className={`micro border px-2.5 py-1 ${
-                  activeId === null
-                    ? "border-accent bg-accent/15 text-fg"
-                    : "border-[var(--hairline)] text-muted hover:border-accent hover:text-fg"
-                }`}
+                aria-label={c.ui.allBodies + " (Esc)"}
+                className={"micro border px-2.5 py-1 " + (activeId === null
+                  ? "border-accent bg-accent/15 text-fg"
+                  : "border-[var(--hairline)] text-muted hover:border-accent hover:text-fg"
+                )}
               >
                 [ESC] {c.ui.allBodies}
               </button>
@@ -149,12 +150,11 @@ export function HudOverlay({
                     onMouseEnter={() => onHoverBody(body.id)}
                     onMouseLeave={() => onHoverBody(null)}
                     aria-pressed={isSelected}
-                    aria-label={`${sec.body}: ${sec.label} (${body.shortcut})`}
-                    className={`micro border px-2.5 py-1 ${
-                      isSelected
-                        ? "border-accent bg-accent/15 text-fg"
-                        : "border-[var(--hairline)] text-muted hover:border-accent hover:text-fg"
-                    }`}
+                    aria-label={sec.body + ": " + sec.label + " (" + body.shortcut + ")"}
+                    className={"micro border px-2.5 py-1 " + (isSelected
+                      ? "border-accent bg-accent/15 text-fg"
+                      : "border-[var(--hairline)] text-muted hover:border-accent hover:text-fg"
+                    )}
                   >
                     [{body.shortcut}] {sec.body} · {sec.label}
                   </button>
